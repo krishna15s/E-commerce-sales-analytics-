@@ -1,0 +1,4 @@
+model,MAE,MAPE_%
+Baseline (same month last year),150000.6,13.8
+Ridge regression,146947.8,14.0
+Random forest,158619.1,12.4

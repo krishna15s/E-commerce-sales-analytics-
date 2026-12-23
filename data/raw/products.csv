@@ -1,0 +1,161 @@
+product_id,product_name,category_id,price,cost_price
+1,Aarav Bluetooth Earbuds,1,10320,8507.82
+2,Nova Bluetooth Earbuds,1,14373,11581.61
+3,Zenith Bluetooth Earbuds,1,721,566.53
+4,Indus Bluetooth Earbuds,1,9815,7846.14
+5,Aarav Smart Watch,1,823,677.8
+6,Nova Smart Watch,1,2130,1681.15
+7,Zenith Smart Watch,1,6202,4941.51
+8,Indus Smart Watch,1,2830,2376.18
+9,Aarav Power Bank,1,4373,3723.19
+10,Nova Power Bank,1,12732,10319.54
+11,Zenith Power Bank,1,9698,8053.94
+12,Indus Power Bank,1,22290,17646.89
+13,Aarav Wireless Mouse,1,10500,8840.85
+14,Nova Wireless Mouse,1,3100,2643.82
+15,Zenith Wireless Mouse,1,912,735.82
+16,Indus Wireless Mouse,1,9205,7238.25
+17,Aarav Speaker,1,1786,1481.18
+18,Nova Speaker,1,3135,2640.79
+19,Zenith Speaker,1,829,681.23
+20,Indus Speaker,1,1212,979.02
+21,Aarav Cotton T-Shirt,2,929,486.9
+22,Nova Cotton T-Shirt,2,1838,1123.98
+23,Zenith Cotton T-Shirt,2,2588,1368.53
+24,Indus Cotton T-Shirt,2,816,502.3
+25,Aarav Denim Jeans,2,1755,1124.12
+26,Nova Denim Jeans,2,502,332.71
+27,Zenith Denim Jeans,2,2301,1270.85
+28,Indus Denim Jeans,2,1861,991.61
+29,Aarav Kurta,2,982,558.22
+30,Nova Kurta,2,429,276.6
+31,Zenith Kurta,2,1692,989.58
+32,Indus Kurta,2,1295,693.45
+33,Aarav Running Shoes,2,1550,885.05
+34,Nova Running Shoes,2,1274,780.88
+35,Zenith Running Shoes,2,323,190.77
+36,Indus Running Shoes,2,521,310.19
+37,Aarav Saree,2,2734,1707.92
+38,Nova Saree,2,347,214.0
+39,Zenith Saree,2,640,353.79
+40,Indus Saree,2,1267,674.43
+41,Aarav Mixer Grinder,3,2314,1645.79
+42,Nova Mixer Grinder,3,4024,2977.61
+43,Zenith Mixer Grinder,3,216,161.83
+44,Indus Mixer Grinder,3,2868,2020.72
+45,Aarav Bedsheet Set,3,361,252.65
+46,Nova Bedsheet Set,3,349,236.08
+47,Zenith Bedsheet Set,3,1034,738.56
+48,Indus Bedsheet Set,3,606,414.73
+49,Aarav Water Bottle,3,757,567.36
+50,Nova Water Bottle,3,307,197.88
+51,Zenith Water Bottle,3,5706,3857.46
+52,Indus Water Bottle,3,531,341.8
+53,Aarav Cookware Set,3,3532,2380.47
+54,Nova Cookware Set,3,1046,760.79
+55,Zenith Cookware Set,3,284,185.08
+56,Indus Cookware Set,3,1071,787.95
+57,Aarav Table Lamp,3,616,425.34
+58,Nova Table Lamp,3,382,251.05
+59,Zenith Table Lamp,3,3278,2208.27
+60,Indus Table Lamp,3,981,671.71
+61,Aarav Face Wash,4,572,299.17
+62,Nova Face Wash,4,127,71.77
+63,Zenith Face Wash,4,112,61.72
+64,Indus Face Wash,4,266,163.32
+65,Aarav Sunscreen,4,135,72.12
+66,Nova Sunscreen,4,165,78.12
+67,Zenith Sunscreen,4,567,327.48
+68,Indus Sunscreen,4,584,371.36
+69,Aarav Hair Oil,4,1764,975.82
+70,Nova Hair Oil,4,1040,650.11
+71,Zenith Hair Oil,4,427,235.56
+72,Indus Hair Oil,4,1658,890.49
+73,Aarav Lipstick,4,410,242.7
+74,Nova Lipstick,4,268,146.4
+75,Zenith Lipstick,4,370,235.36
+76,Indus Lipstick,4,1186,567.73
+77,Aarav Perfume,4,150,81.04
+78,Nova Perfume,4,137,71.1
+79,Zenith Perfume,4,230,119.9
+80,Indus Perfume,4,880,441.45
+81,Aarav Python Guide,5,182,135.3
+82,Nova Python Guide,5,230,188.76
+83,Zenith Python Guide,5,428,338.7
+84,Indus Python Guide,5,722,543.57
+85,Aarav Novel,5,272,201.32
+86,Nova Novel,5,259,201.68
+87,Zenith Novel,5,242,179.47
+88,Indus Novel,5,203,166.47
+89,Aarav Exam Prep Book,5,340,250.47
+90,Nova Exam Prep Book,5,812,615.6
+91,Zenith Exam Prep Book,5,811,604.5
+92,Indus Exam Prep Book,5,399,317.68
+93,Aarav Biography,5,647,495.46
+94,Nova Biography,5,303,247.15
+95,Zenith Biography,5,617,494.16
+96,Indus Biography,5,885,710.47
+97,Aarav Comic Set,5,188,141.16
+98,Nova Comic Set,5,199,160.84
+99,Zenith Comic Set,5,466,348.12
+100,Indus Comic Set,5,216,172.09
+101,Aarav Yoga Mat,6,2954,1795.2
+102,Nova Yoga Mat,6,1225,878.33
+103,Zenith Yoga Mat,6,260,183.48
+104,Indus Yoga Mat,6,378,244.4
+105,Aarav Cricket Bat,6,366,244.91
+106,Nova Cricket Bat,6,2267,1494.62
+107,Zenith Cricket Bat,6,470,296.03
+108,Indus Cricket Bat,6,2425,1548.25
+109,Aarav Dumbbell Set,6,377,271.31
+110,Nova Dumbbell Set,6,4764,3256.29
+111,Zenith Dumbbell Set,6,648,435.14
+112,Indus Dumbbell Set,6,2052,1251.43
+113,Aarav Football,6,619,380.02
+114,Nova Football,6,269,178.27
+115,Zenith Football,6,1871,1350.9
+116,Indus Football,6,389,264.78
+117,Aarav Badminton Racket,6,5387,3541.0
+118,Nova Badminton Racket,6,4847,3052.76
+119,Zenith Badminton Racket,6,1101,696.28
+120,Indus Badminton Racket,6,263,189.78
+121,Aarav Basmati Rice,7,907,785.24
+122,Nova Basmati Rice,7,156,137.05
+123,Zenith Basmati Rice,7,470,405.3
+124,Indus Basmati Rice,7,466,412.04
+125,Aarav Dry Fruits Pack,7,237,209.4
+126,Nova Dry Fruits Pack,7,538,463.95
+127,Zenith Dry Fruits Pack,7,300,267.63
+128,Indus Dry Fruits Pack,7,158,137.17
+129,Aarav Green Tea,7,873,784.78
+130,Nova Green Tea,7,96,84.04
+131,Zenith Green Tea,7,121,104.59
+132,Indus Green Tea,7,196,175.83
+133,Aarav Honey,7,1187,1063.62
+134,Nova Honey,7,182,163.19
+135,Zenith Honey,7,110,99.33
+136,Indus Honey,7,92,82.4
+137,Aarav Spice Box,7,92,80.56
+138,Nova Spice Box,7,585,517.79
+139,Zenith Spice Box,7,201,176.84
+140,Indus Spice Box,7,1037,895.08
+141,Aarav Building Blocks,8,223,154.89
+142,Nova Building Blocks,8,378,258.96
+143,Zenith Building Blocks,8,937,620.03
+144,Indus Building Blocks,8,227,151.57
+145,Aarav Board Game,8,823,580.85
+146,Nova Board Game,8,1908,1359.88
+147,Zenith Board Game,8,2445,1726.47
+148,Indus Board Game,8,1961,1164.11
+149,Aarav Remote Car,8,2837,1724.09
+150,Nova Remote Car,8,1648,1038.33
+151,Zenith Remote Car,8,1646,1154.11
+152,Indus Remote Car,8,851,551.46
+153,Aarav Puzzle,8,2037,1334.66
+154,Nova Puzzle,8,565,356.21
+155,Zenith Puzzle,8,409,286.48
+156,Indus Puzzle,8,727,481.01
+157,Aarav Soft Toy,8,373,249.37
+158,Nova Soft Toy,8,537,362.02
+159,Zenith Soft Toy,8,557,347.57
+160,Indus Soft Toy,8,445,261.29
